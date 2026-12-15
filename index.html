@@ -1305,31 +1305,6 @@ function renderHomeSection(container) {
         </div>
       </section>
 
-      <!-- OFFICIAL CASPAM MATH 461 RUBRIC ALIGNMENT MATRIX (100 MARKS) -->
-      <section class="lux-card p-6 space-y-4 reveal-section">
-        <div class="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <span class="text-xs font-mono uppercase text-[#D6B77A]">BS Mathematics (Semester VII) • Official Marking Scheme</span>
-            <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#FAF7F2] mt-0.5">CASPAM Competition Rubric Alignment (100 / 100 Marks)</h2>
-            <p class="text-xs text-[#C8BBC7]">Click any of the 12 official marking criteria below to jump straight to its live mathematical validation and interactive lab.</p>
-          </div>
-          <button onclick="navigateTo('about')" class="px-3.5 py-1.5 rounded-xl bg-[#2D1C30] hover:bg-[#38253D] border border-[#D6B77A]/60 text-[#E8D5AC] font-semibold text-xs transition">
-            Open Full Viva Defense &amp; Rubric Matrix →
-          </button>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
-          ${RUBRIC_CRITERIA.map(r => `
-            <button onclick="navigateTo('${r.route}')" class="text-left p-3.5 rounded-xl bg-[#2D1C30]/95 hover:bg-[#38253D] border border-[#59445B] hover:border-[#D6B77A] transition space-y-1">
-              <div class="flex items-center justify-between gap-2">
-                <span class="font-mono font-bold text-[#D6B77A]">#${r.id}</span>
-                <span class="px-2 py-0.5 rounded-full bg-[#D6B77A]/20 border border-[#D6B77A]/55 text-[#E8D5AC] font-mono text-[11px] font-bold">${r.marks} Marks</span>
-              </div>
-              <div class="font-semibold text-[#FAF7F2] leading-snug">${r.title}</div>
-              <div class="text-[11px] text-[#C8BBC7] line-clamp-2">${r.evidence}</div>
-            </button>
-          `).join('')}
-        </div>
-      </section>
 
       <!-- STRUCTURED LEARNING JOURNEY -->
       <section class="lux-card p-6 reveal-section">
@@ -4539,48 +4514,6 @@ function renderAboutReferencesSection(container) {
         </div>
       </div>
 
-      <!-- Complete 12-Criterion CASPAM MATH 461 Rubric Matrix (100 / 100 Marks) -->
-      <div class="lux-card-gold p-6 md:p-8 space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#59445B] pb-4">
-          <div>
-            <span class="text-xs font-mono uppercase text-[#D6B77A]">BS Mathematics (Semester VII) • Official Evaluation Checklist</span>
-            <h2 class="font-display text-2xl sm:text-3xl font-bold text-[#FAF7F2] mt-0.5">CASPAM Website Competition Rubric &amp; Viva Defense Guide (100 Marks)</h2>
-            <p class="text-xs text-[#C8BBC7] mt-1">All 12 official marking criteria are explicitly mapped to interactive modules, verified algorithms, and held-out metrics across this website.</p>
-          </div>
-          <span class="px-3.5 py-1.5 rounded-xl bg-[#D6B77A]/20 border border-[#D6B77A]/60 text-[#FAF7F2] font-mono text-xs font-bold">Total: 100 / 100 Marks</span>
-        </div>
-
-        <div class="overflow-x-auto">
-          <table class="w-full text-left text-xs border-collapse">
-            <thead>
-              <tr class="border-b border-[#59445B] text-[#E8D5AC] font-mono">
-                <th class="py-2.5 px-3">#</th>
-                <th class="py-2.5 px-3">Marking Criterion</th>
-                <th class="py-2.5 px-3">Marks</th>
-                <th class="py-2.5 px-3">Website Location</th>
-                <th class="py-2.5 px-3">Mathematical &amp; Algorithmic Evidence</th>
-                <th class="py-2.5 px-3 text-right">Verify</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-[#59445B]/60">
-              ${RUBRIC_CRITERIA.map(r => `
-                <tr class="hover:bg-[#211522]/70 transition">
-                  <td class="py-3 px-3 font-mono font-bold text-[#D6B77A]">${r.id}</td>
-                  <td class="py-3 px-3 font-semibold text-[#FAF7F2]">${r.title}</td>
-                  <td class="py-3 px-3 font-mono font-bold text-[#E8D5AC]">${r.marks}</td>
-                  <td class="py-3 px-3 font-mono text-[#D6B77A]">${r.sectionLabel}</td>
-                  <td class="py-3 px-3 text-[#C8BBC7]">${r.evidence}</td>
-                  <td class="py-3 px-3 text-right">
-                    <button onclick="navigateTo('${r.route}')" class="px-2.5 py-1 rounded-lg bg-[#D6B77A]/20 hover:bg-[#D6B77A] hover:text-[#211522] border border-[#D6B77A]/55 text-[#FAF7F2] font-semibold transition whitespace-nowrap">
-                      Open Lab →
-                    </button>
-                  </td>
-                </tr>
-              `).join('')}
-            </tbody>
-          </table>
-        </div>
-      </div>
 
       <div class="lux-card p-6 space-y-3 text-xs text-[#C8BBC7]">
         <h3 class="font-display font-bold text-2xl text-[#FAF7F2]">Primary Academic &amp; Software References</h3>
