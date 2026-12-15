@@ -1,10 +1,32 @@
-# MATH461 — Machine Learning Lab
+# Machine Learning Intelligence Lab
+### MATH 461 — Fundamentals of Machine Learning
 
-A simple web-based project for the MATH461 Machine Learning Lab. This repository keeps the website lightweight and easy to run, with the main page built in a single HTML file.
+An interactive machine-learning learning platform developed for the MATH 461 course at the Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM), Bahauddin Zakariya University, Multan.
 
-## Project Overview
+## Project Objective
 
-The project is intended to present MATH461 machine-learning lab material in a clear, organized, and accessible webpage. The page content can be updated as course topics, practical activities, and learning resources are finalized.
+The objective of the Machine Learning Intelligence Lab is to connect the mathematical foundations of machine learning with practical, interactive experimentation. The website provides a structured environment in which students can explore core machine-learning concepts, understand the mathematics behind algorithms, adjust model parameters, observe results through visualizations, and evaluate model performance.
+
+Rather than presenting machine learning as theory alone, the platform is designed to help learners investigate how algorithms work, why particular methods are used, how models are assessed, and where machine-learning techniques can be applied to real-world problems.
+
+## Learning Goals
+
+- Build an understanding of the mathematical and statistical foundations of machine learning.
+- Explore data preparation, feature processing, supervised learning, unsupervised learning, and model evaluation.
+- Experiment with interactive simulations and parameter controls to observe how algorithms behave.
+- Interpret plots, decision boundaries, metrics, and model outputs.
+- Relate classroom concepts to practical applications, including the inventory anomaly detection semester project.
+
+## Website Features
+
+- Structured coverage of the MATH 461 machine-learning syllabus.
+- Mathematical explanations and formula rendering.
+- Interactive algorithm simulations and what-if experiments.
+- Data preprocessing and model evaluation demonstrations.
+- Interactive 2D and 3D visualizations.
+- Knowledge-check assessment with explanations.
+- A section presenting the end-to-end inventory anomaly detection semester project.
+- Academic references and project information.
 
 ## Repository Structure
 
@@ -14,12 +36,25 @@ math461-ml-lab/
 └── index.html
 ```
 
-- **index.html** — Main webpage. The page structure, styling, and any client-side JavaScript can be kept in this file.
-- **README.md** — Project overview and usage instructions.
+- **index.html** — Complete website, including its page structure, styling, interactive features, and client-side scripts.
+- **README.md** — Project objective, overview, features, and setup instructions.
 
-## Getting Started
+## Technologies
 
-1. Clone the repository:
+- HTML5
+- CSS3
+- JavaScript
+- Tailwind CSS
+- KaTeX for mathematical notation
+- Plotly.js for interactive visualizations
+- HTML Canvas for animated visual elements
+- Lucide icons
+
+The webpage loads several libraries and fonts from external CDNs, so an internet connection is needed for all externally hosted assets to appear correctly.
+
+## Run the Website
+
+1. Clone this repository:
 
    ```bash
    git clone https://github.com/ayeshawaheed453-9/math461-ml-lab.git
@@ -31,34 +66,38 @@ math461-ml-lab/
    cd math461-ml-lab
    ```
 
-3. Open `index.html` in your web browser.
+3. Open `index.html` in a modern web browser.
 
-No Python environment, package installation, or build process is required for this basic HTML setup.
-
-## Technologies
-
-- HTML5
-- CSS3 (if styling is included in the page)
-- JavaScript (if interactive features are included in the page)
-
-## Customization
-
-Edit `index.html` to add or update the lab information, explanations, examples, visuals, and other webpage content. Keep the README in sync whenever the project structure or setup steps change.
+No local package installation or build step is required for the current single-file website.
 
 ## Deployment
 
-The website can be published as a static site using GitHub Pages:
+This is a static website and can be hosted with GitHub Pages:
 
 1. Open the repository on GitHub.
-2. Go to **Settings → Pages**.
+2. Select **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and the `/(root)` folder, then save.
-5. After GitHub Pages finishes publishing, use the URL shown in the Pages settings.
+4. Select the `main` branch and the root folder (`/(root)`).
+5. Save the settings and wait for GitHub Pages to publish the site.
 
-## Maintainer
+## Academic Information
+
+- **Course:** MATH 461 — Fundamentals of Machine Learning
+- **Institution:** Bahauddin Zakariya University, Multan
+- **Department/Centre:** CASPAM
+- **Instructor:** Prof. Dr. Imran Javaid
+- **Student:** Ayesha Waheed
+- **Roll Number:** BSE-23-12
+- **Academic Year:** 2026
+
+## Academic Use
+
+This website is an educational course project. Use it to support learning and experimentation; verify results and consult the cited academic references when studying the underlying methods.
+
+## Author
 
 **Ayesha Waheed**
 
 ---
 
-*Created for the MATH461 Machine Learning Lab.*
+*MATH 461 — Machine Learning Intelligence Lab*
