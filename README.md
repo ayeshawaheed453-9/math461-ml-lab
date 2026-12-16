@@ -1,11 +1,11 @@
-# 🤖 Machine Learning Intelligence Lab
+# 🤖 ML Innovation Lab
 ### 📘 MATH 461 — Fundamentals of Machine Learning
 
 An interactive machine-learning learning platform developed for the MATH 461 course at the Centre for Advanced Studies in Pure and Applied Mathematics (CASPAM), Bahauddin Zakariya University, Multan.
 
 ## 🎯 Project Objective
 
-The objective of the Machine Learning Intelligence Lab is to connect the mathematical foundations of machine learning with practical, interactive experimentation. The website provides a structured environment in which students can explore core machine-learning concepts, understand the mathematics behind algorithms, adjust model parameters, observe results through visualizations, and evaluate model performance.
+The objective of the ML Innovation Lab is to connect the mathematical foundations of machine learning with practical, interactive experimentation. The website provides a structured environment in which students can explore core machine-learning concepts, understand the mathematics behind algorithms, adjust model parameters, observe results through visualizations, and evaluate model performance.
 
 Rather than presenting machine learning as theory alone, the platform is designed to help learners investigate how algorithms work, why particular methods are used, how models are assessed, and where machine-learning techniques can be applied to real-world problems.
 
@@ -98,4 +98,4 @@ This website is an educational course project. Use it to support learning and ex
 
 ---
 
-✨ *MATH 461 — Machine Learning Intelligence Lab*
+✨ *MATH 461 — ML Innovation Lab*
